@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy Cristian David Cañas Ospina 👋
 
-<!--
-**cd7-gis/cd7-gis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ciencias Ambientales** y apasionado por los **Sistemas de Información Geográfica (SIG)**, la teledetección y el análisis de datos ambientales y espaciales.
 
-Here are some ideas to get you started:
+## 🌿 Sobre mí
+* 📍 Medellín / Antioquia, Colombia
+* 🛰️ Trabajo con análisis geoespacial, cobertura del suelo, teledetección y datos ambientales
+* 📊 Me interesa combinar SIG, programación y análisis estadístico para entender territorios y ecosistemas
+* 🔗 Portafolio web: [portafolio-cristian-canas.lovable.app](https://portafolio-cristian-canas.lovable.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Herramientas y Stack
+**SIG y Teledetección**
+![QGIS](https://img.shields.io/badge/QGIS-40B037?style=flat&logo=qgis&logoColor=white)
+![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7BB6?style=flat&logo=esri&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat&logo=googleearth&logoColor=white)
+
+**Lenguajes y Análisis de Datos**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+
+## 🌐 Enlaces y Perfiles
+* 💼 LinkedIn: [cristian-david-cañas-ospina7](https://www.linkedin.com/in/cristian-david-cañas-ospina7)
