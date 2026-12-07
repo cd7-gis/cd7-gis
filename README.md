@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Cristian David - Windows Terminal">
+</p>
+
 # Hola, soy Cristian David Cañas Ospina 👋
 
 🌿 Ciencias Ambientales | 💻 Desarrollo de Software | 🛰️ SIG 
