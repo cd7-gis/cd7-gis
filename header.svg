@@ -27,7 +27,7 @@
         font-family="Segoe UI, Arial" font-size="16">›_</text>
 
   <text x="145" y="55" fill="#E5E7EB"
-        font-family="Segoe UI, Arial" font-size="14">Windows PowerShell</text>
+        font-family="Segoe UI, Arial" font-size="14"> </text>
 
   <text x="325" y="55" fill="#AAB4C0"
         font-family="Segoe UI, Arial" font-size="18">×</text>
