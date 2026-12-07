@@ -1,0 +1,73 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101820"/>
+      <stop offset="100%" stop-color="#080D14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="390" fill="#0D1117"/>
+
+  <!-- Ventana -->
+  <rect x="70" y="25" width="1060" height="340"
+        rx="12" fill="url(#background)"
+        stroke="#64748B" stroke-width="1.5"/>
+
+  <!-- Barra superior -->
+  <path d="M82 25 H1118 Q1130 25 1130 37 V75 H70 V37 Q70 25 82 25"
+        fill="#202938"/>
+
+  <!-- Pestaña -->
+  <path d="M85 25 H345 Q357 25 357 37 V75 H85 Z"
+        fill="#111923"/>
+
+  <text x="110" y="55" fill="#E5E7EB"
+        font-family="Segoe UI, Arial" font-size="16">›_</text>
+
+  <text x="145" y="55" fill="#E5E7EB"
+        font-family="Segoe UI, Arial" font-size="14">Windows PowerShell</text>
+
+  <text x="325" y="55" fill="#AAB4C0"
+        font-family="Segoe UI, Arial" font-size="18">×</text>
+
+  <!-- Nueva pestaña -->
+  <text x="385" y="55" fill="#D1D5DB"
+        font-family="Segoe UI, Arial" font-size="20">+</text>
+
+  <!-- Controles de ventana -->
+  <path d="M1010 49 H1026" stroke="#D1D5DB" stroke-width="1.5"/>
+  <rect x="1050" y="42" width="12" height="12"
+        fill="none" stroke="#D1D5DB" stroke-width="1.3"/>
+  <path d="M1090 42 L1102 54 M1102 42 L1090 54"
+        stroke="#D1D5DB" stroke-width="1.5"/>
+
+  <path d="M70 75 H1130" stroke="#384454"/>
+
+  <!-- Terminal -->
+  <g font-family="Consolas, 'Courier New', monospace">
+
+    <text x="110" y="125" fill="#4ADE80" font-size="18">PS C:\Cristian\Cd7-gis&gt; whoami</text>
+
+    <text x="110" y="180" fill="#F1F5F9"
+          font-size="35" font-weight="bold">Cristian David Cañas Ospina</text>
+
+    <text x="110" y="212" fill="#94A3B8" font-size="17">
+      Ciencias Ambientales · Desarrollo de Software · Medellín, Colombia
+    </text>
+
+    <text x="110" y="265" fill="#4ADE80" font-size="18">PS C:\Users\Cristian&gt; enfoque</text>
+
+    <text x="110" y="297" fill="#CBD5E1" font-size="16">
+      SIG · Python · Teledetección · Análisis de datos ambientales
+    </text>
+
+    <text x="110" y="337" fill="#4ADE80" font-size="18">
+      PS C:\Users\Cristian&gt;
+    </text>
+
+    <rect x="405" y="319" width="11" height="23"
+          rx="1" fill="#4ADE80"/>
+  </g>
+</svg>
