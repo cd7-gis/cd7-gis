@@ -39,5 +39,5 @@ No todo ocurre frente a una pantalla. También disfruto:
 
 ## 🌐 Conecta conmigo
 * 💼 LinkedIn: [cristian-david-cañas-ospina7](https://www.linkedin.com/in/cristian-david-cañas-ospina7)
- organizar el readme de mi github
+
 * 🌎 Portafolio: [portafolio-cristian-canas.lovable.app](https://portafolio-cristian-canas.lovable.app)
