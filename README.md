@@ -1,10 +1,12 @@
 # Hola, soy Cristian David Cañas Ospina 👋
 
-Estudiante de **Ciencias Ambientales** y apasionado por los **Sistemas de Información Geográfica (SIG)**, la teledetección y el análisis de datos ambientales y espaciales.
+Estudiante de **Ciencias Ambientales** y apasionado por los **Sistemas de Información Geográfica (SIG)** y el análisis de datos ambientales y espaciales.
+
+**"Leer el territorio con datos y código también es una forma de cuidarlo y acercarlo a las personas."**
 
 ## 🌿 Sobre mí
 * 📍 Medellín / Antioquia, Colombia
-* 🛰️ Trabajo con análisis geoespacial, cobertura del suelo, teledetección y datos ambientales
+* 🛰️ Trabajo con análisis geoespacial y datos 
 * 📊 Me interesa combinar SIG, programación y análisis estadístico para entender territorios y ecosistemas
 * 🔗 Portafolio web: [portafolio-cristian-canas.lovable.app](https://portafolio-cristian-canas.lovable.app)
 
