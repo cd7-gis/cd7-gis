@@ -23,9 +23,10 @@ Estudiante de **Ciencias Ambientales** y **Programación de Software**  interesa
 ![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat&logo=googleearth&logoColor=white)
 
 **Lenguajes programación**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)     ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) 
+
 **Entornos**
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)  ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)   ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)   ![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 ## ☕ Fuera del código
 No todo ocurre frente a una pantalla. También disfruto:
@@ -33,6 +34,8 @@ No todo ocurre frente a una pantalla. También disfruto:
 * 🏔️ Caminar por las montañas y descubrir nuevos paisajes.
 * 🎪 El circo y las expresiones artísticas.
 * ☕ Un buen café y las conversaciones que lo acompañan.
+* 🚴 Montar bicicleta Fixie.
+* [}{] Practicar Diabolo y malabares.
 
 ## 🌐 Conecta conmigo
 * 💼 LinkedIn: [cristian-david-cañas-ospina7](https://www.linkedin.com/in/cristian-david-cañas-ospina7)
